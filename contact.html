@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StudentConnect education and scholarship information portal for students in Sindh, Pakistan.">
+  <title>Contact | StudentConnect</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body id="top">
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top portal-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+      <span class="brand-icon">SE</span><span>Student<span class="brand-light">Connect</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portalNav" aria-controls="portalNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="portalNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item" href="scholarships.html">Scholarships</a></li>
+            <li><a class="dropdown-item" href="universities.html">Universities</a></li>
+            <li><a class="dropdown-item" href="admissions.html">Admission Updates</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link " href="scholarships.html">Scholarships</a></li>
+        <li class="nav-item"><a class="nav-link " href="universities.html">Universities</a></li>
+        <li class="nav-item"><a class="nav-link " href="admissions.html">Admissions</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-portal btn-sm px-3" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<header class="page-banner contact-banner"><div class="container"><span class="eyebrow eyebrow-light">WE ARE HERE TO HELP</span><h1 class="display-4 fw-bold text-white mt-2">Contact StudentConnect</h1><p class="lead text-white-50 mb-0">Send a question about using this educational portal.</p></div></header>
+<main>
+<section class="py-5"><div class="container"><div class="row g-5">
+  <div class="col-lg-5"><span class="eyebrow">GET IN TOUCH</span><h2 class="section-title mt-2">Have a question?</h2><p class="text-secondary">Use the sample form to send a message about the website or suggest an educational resource.</p>
+    <div class="contact-detail mt-4"><span class="contact-symbol">⌖</span><div><h3 class="h6 fw-bold mb-1">Location</h3><p class="text-secondary mb-0">Sindh, Pakistan</p></div></div>
+    <div class="contact-detail"><span class="contact-symbol">✉</span><div><h3 class="h6 fw-bold mb-1">Email</h3><p class="text-secondary mb-0">studentconnect@example.com</p></div></div>
+    <div class="contact-detail"><span class="contact-symbol">ⓘ</span><div><h3 class="h6 fw-bold mb-1">Project information</h3><p class="text-secondary mb-0">Educational prototype – not an official government or university portal.</p></div></div>
+    <div class="alert alert-info border-0 rounded-4 mt-4 small" role="alert">Do not send passwords, identity numbers or other sensitive personal information through this sample form.</div>
+  </div>
+  <div class="col-lg-7"><div class="contact-form-panel"><h2 class="h3 fw-bold mb-1">Send us a message</h2><p class="text-secondary small mb-4">Fields marked with * are required.</p>
+    <div id="formSuccess" class="alert alert-success d-none" role="alert">Thank you! Your sample message has been submitted successfully.</div>
+    <form id="contactForm" novalidate>
+      <div class="row g-3">
+        <div class="col-md-6"><label for="studentName" class="form-label">Full name *</label><input class="form-control" id="studentName" type="text" placeholder="Enter your name" required><div class="invalid-feedback">Please enter your name.</div></div>
+        <div class="col-md-6"><label for="studentEmail" class="form-label">Email address *</label><input class="form-control" id="studentEmail" type="email" placeholder="name@example.com" required><div class="invalid-feedback">Please enter a valid email address.</div></div>
+        <div class="col-12"><label for="questionType" class="form-label">What is your question about? *</label><select class="form-select" id="questionType" required><option value="" selected disabled>Select a topic</option><option>Scholarship information</option><option>University directory</option><option>Admission preparation</option><option>Website feedback</option><option>Other</option></select><div class="invalid-feedback">Please select a topic.</div></div>
+        <div class="col-12"><label for="studentMessage" class="form-label">Message *</label><textarea class="form-control" id="studentMessage" rows="5" placeholder="Write your message..." required minlength="10"></textarea><div class="invalid-feedback">Please enter at least 10 characters.</div></div>
+        <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="demoConsent" required><label class="form-check-label small text-secondary" for="demoConsent">I understand this is a demonstration form and does not send data to a server. *</label><div class="invalid-feedback">Please confirm before submitting.</div></div></div>
+        <div class="col-12"><button class="btn btn-portal btn-lg w-100" type="submit">Submit message <span aria-hidden="true">→</span></button></div>
+      </div>
+    </form>
+  </div></div>
+</div></div></section>
+</main>
+
+
+<footer class="portal-footer">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <a class="footer-brand" href="index.html">StudentConnect</a>
+        <p class="text-white-50 mt-2 mb-0">A student information portal concept for exploring education, scholarships and admission resources in Sindh.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="footer-heading">Explore</h6>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="universities.html">Universities</a>
+        <a href="admissions.html">Admissions</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="footer-heading">Portal</h6>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="#top">Back to top</a>
+      </div>
+      <div class="col-lg-3">
+        <h6 class="footer-heading">Important note</h6>
+        <p class="small text-white-50 mb-0">This is a student project. Listings and notices are sample content, not live scholarship or admission announcements.</p>
+      </div>
+    </div>
+    <hr class="border-light border-opacity-25 my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="small text-white-50 mb-0">© <span class="current-year">2026</span> StudentConnect. Educational website project.</p>
+      <p class="small text-white-50 mb-0"></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

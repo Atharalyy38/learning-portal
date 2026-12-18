@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StudentConnect education and scholarship information portal for students in Sindh, Pakistan.">
+  <title>Scholarships | StudentConnect</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body id="top">
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top portal-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+      <span class="brand-icon">SE</span><span>Student<span class="brand-light">Connect</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portalNav" aria-controls="portalNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="portalNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item" href="scholarships.html">Scholarships</a></li>
+            <li><a class="dropdown-item" href="universities.html">Universities</a></li>
+            <li><a class="dropdown-item" href="admissions.html">Admission Updates</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link active" href="scholarships.html">Scholarships</a></li>
+        <li class="nav-item"><a class="nav-link " href="universities.html">Universities</a></li>
+        <li class="nav-item"><a class="nav-link " href="admissions.html">Admissions</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-portal btn-sm px-3" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<header class="page-banner scholarship-banner"><div class="container"><span class="eyebrow eyebrow-light">FIND FUNDING POSSIBILITIES</span><h1 class="display-4 fw-bold text-white mt-2">Scholarship guide</h1><p class="lead text-white-50 mb-0">Learn about common funding categories and how to prepare.</p></div></header>
+<main>
+<section class="py-5"><div class="container">
+  <div class="alert alert-warning border-0 rounded-4" role="alert"><strong>Sample information only:</strong> The categories below are for learning purposes. They are not verified active scholarship announcements. Check official sources before applying.</div>
+  <div class="row align-items-end g-3 mb-4"><div class="col-md-8"><span class="eyebrow">FUNDING CATEGORIES</span><h2 class="section-title mt-2 mb-0">Explore different types of support.</h2></div><div class="col-md-4 text-md-end"><span class="badge badge-violet rounded-pill px-3 py-2">Student resource</span></div></div>
+  <div class="row g-4">
+    <div class="col-md-6 col-xl-3"><article class="scholarship-card h-100"><div class="scholarship-top violet-bg"><span>01</span><span class="fs-2">✦</span></div><div class="p-4"><span class="badge badge-violet mb-3">Academic performance</span><h3 class="h5 fw-bold">Merit-based support</h3><p class="text-secondary small">Often considers grades, academic results or other achievement criteria.</p><button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#scholarshipModal" data-topic="Merit-based support">View details</button></div></article></div>
+    <div class="col-md-6 col-xl-3"><article class="scholarship-card h-100"><div class="scholarship-top teal-bg"><span>02</span><span class="fs-2">♡</span></div><div class="p-4"><span class="badge badge-teal mb-3">Financial assistance</span><h3 class="h5 fw-bold">Need-based support</h3><p class="text-secondary small">May consider a student's financial circumstances and supporting documents.</p><button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#scholarshipModal" data-topic="Need-based support">View details</button></div></article></div>
+    <div class="col-md-6 col-xl-3"><article class="scholarship-card h-100"><div class="scholarship-top orange-bg"><span>03</span><span class="fs-2">⌘</span></div><div class="p-4"><span class="badge badge-orange mb-3">Subject focused</span><h3 class="h5 fw-bold">STEM opportunities</h3><p class="text-secondary small">May support study in science, technology, engineering and mathematics fields.</p><button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#scholarshipModal" data-topic="STEM opportunities">View details</button></div></article></div>
+    <div class="col-md-6 col-xl-3"><article class="scholarship-card h-100"><div class="scholarship-top blue-bg"><span>04</span><span class="fs-2">⌕</span></div><div class="p-4"><span class="badge badge-blue mb-3">Research</span><h3 class="h5 fw-bold">Research grants</h3><p class="text-secondary small">Can support eligible student research projects, subject to program rules.</p><button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#scholarshipModal" data-topic="Research grants">View details</button></div></article></div>
+  </div>
+</div></section>
+<section class="py-5 bg-pale"><div class="container"><div class="row g-5 align-items-center"><div class="col-lg-5"><span class="eyebrow">GET READY</span><h2 class="section-title mt-2">Common documents to organize</h2><p class="text-secondary">Each scholarship can have different requirements. Use this as a general preparation checklist, not a final document list.</p></div><div class="col-lg-7"><div class="checklist-panel"><div class="form-check py-2"><input class="form-check-input prep-check" type="checkbox" id="doc1"><label class="form-check-label" for="doc1">Academic transcripts or marksheets</label></div><div class="form-check py-2"><input class="form-check-input prep-check" type="checkbox" id="doc2"><label class="form-check-label" for="doc2">Valid identification document</label></div><div class="form-check py-2"><input class="form-check-input prep-check" type="checkbox" id="doc3"><label class="form-check-label" for="doc3">Personal statement, where required</label></div><div class="form-check py-2"><input class="form-check-input prep-check" type="checkbox" id="doc4"><label class="form-check-label" for="doc4">Recommendation letters, where required</label></div><div class="form-check py-2"><input class="form-check-input prep-check" type="checkbox" id="doc5"><label class="form-check-label" for="doc5">Financial documents, if requested</label></div><div class="progress mt-3" role="progressbar" aria-label="Document checklist progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><div id="prepProgress" class="progress-bar" style="width:0%">0%</div></div><p class="small text-secondary mt-2 mb-0" id="prepCount">0 of 5 items checked</p></div></div></div></div></section>
+<div class="modal fade" id="scholarshipModal" tabindex="-1" aria-labelledby="scholarshipModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content border-0 rounded-4"><div class="modal-header border-0"><h5 class="modal-title fw-bold" id="scholarshipModalLabel">Scholarship category</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body pt-0"><p id="modalTopic" class="fw-semibold text-primary"></p><p class="text-secondary">Review the official scholarship advertisement to confirm eligibility, required documents, application procedure and deadlines. This portal does not publish live funding offers.</p></div><div class="modal-footer border-0"><a href="contact.html" class="btn btn-portal">Ask for guidance</a><button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button></div></div></div></div>
+</main>
+
+
+<footer class="portal-footer">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <a class="footer-brand" href="index.html">StudentConnect</a>
+        <p class="text-white-50 mt-2 mb-0">A student information portal concept for exploring education, scholarships and admission resources in Sindh.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="footer-heading">Explore</h6>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="universities.html">Universities</a>
+        <a href="admissions.html">Admissions</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="footer-heading">Portal</h6>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="#top">Back to top</a>
+      </div>
+      <div class="col-lg-3">
+        <h6 class="footer-heading">Important note</h6>
+        <p class="small text-white-50 mb-0">This is a student project. Listings and notices are sample content, not live scholarship or admission announcements.</p>
+      </div>
+    </div>
+    <hr class="border-light border-opacity-25 my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="small text-white-50 mb-0">© <span class="current-year">2026</span> StudentConnect. Educational website project.</p>
+      <p class="small text-white-50 mb-0"></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
